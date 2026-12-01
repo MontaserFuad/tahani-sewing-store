@@ -1,4 +1,4 @@
-export const MAPS_URL = 'https://maps.app.goo.gl/ApwAiwgVLt1cXYwWA?g_st=awb';
+export const MAPS_URL = 'https://maps.app.goo.gl/FLPcdkYrzQ8yeg6Y9';
 export const WHATSAPP_URL = 'https://wa.me/966599130742';
 export const PHONE_DISPLAY = '0578935646';
 
