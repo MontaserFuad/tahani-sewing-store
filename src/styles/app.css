@@ -36,7 +36,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #ff1764; outline-offs
 .menu-toggle { display: none; border: 0; color: white; background: transparent; cursor: pointer; }
 
 .hero { position: relative; isolation: isolate; min-height: 650px; overflow: hidden; color: #fff; background: #11111d; }
-.hero-media { position: absolute; inset: 0; z-index: -3; background-image: url('/manus-storage/file_000000000da0821081240bf598b9ede6_7fe087c1.png'); background-size: cover; background-position: center right; filter: saturate(.95); }
+.hero-media { position: absolute; inset: 0; z-index: -3; background-image: url('/assets/hero-store.jpg'); background-size: cover; background-position: center right; filter: saturate(.95); }
 .hero-shade { position: absolute; inset: 0; z-index: -2; background: linear-gradient(90deg, rgba(10,10,19,.98) 0%, rgba(13,13,23,.91) 25%, rgba(17,17,29,.22) 61%, rgba(17,17,29,.03) 100%); }
 .hero-content { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; min-height: 650px; padding-block: 88px 125px; padding-inline-start: max(0px, 6%); }
 .kicker { display: flex; align-items: center; gap: 12px; margin: 0 0 15px; color: rgba(255,255,255,.82); font-size: 19px; font-weight: 600; }

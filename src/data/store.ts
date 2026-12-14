@@ -10,11 +10,11 @@ export type Category = {
 };
 
 export const categories: Category[] = [
-  { name: 'أدوات خياطة وتطريز', eyebrow: 'كل التفاصيل الصغيرة', image: '/manus-storage/async-images/ARXf7jjtmWJG7CR65Jibx2/image-1.webp', alt: 'أدوات خياطة وتطريز متنوعة داخل متجر تهاني' },
-  { name: 'مكائن خياطة', eyebrow: 'دقة تبدأ من هنا', image: '/manus-storage/async-images/ARXf7jjtmWJG7CR65Jibx2/image-2.webp', alt: 'مكائن خياطة معروضة داخل متجر تهاني' },
-  { name: 'كلف', eyebrow: 'لمسات تكمّل عملك', image: '/manus-storage/async-images/ARXf7jjtmWJG7CR65Jibx2/image-3.webp', alt: 'كلف وأشرطة قماشية ملونة للخياطة' },
-  { name: 'صوف', eyebrow: 'ألوان تصنع الحكاية', image: '/manus-storage/async-images/ARXf7jjtmWJG7CR65Jibx2/image-4.webp', alt: 'كرات صوف ملونة في متجر تهاني' },
-  { name: 'خرز', eyebrow: 'تفاصيل تلمع', image: '/manus-storage/async-images/ARXf7jjtmWJG7CR65Jibx2/image-5.webp', alt: 'خرز ملون مرتب في عبوات داخل متجر تهاني' },
+  { name: 'أدوات خياطة وتطريز', eyebrow: 'كل التفاصيل الصغيرة', image: '/assets/sewing-tools.jpg', alt: 'أدوات خياطة وتطريز متنوعة داخل متجر تهاني' },
+  { name: 'مكائن خياطة', eyebrow: 'دقة تبدأ من هنا', image: '/assets/sewing-machines.jpg', alt: 'مكائن خياطة معروضة داخل متجر تهاني' },
+  { name: 'كلف', eyebrow: 'لمسات تكمّل عملك', image: '/assets/trims.jpg', alt: 'كلف وأشرطة قماشية ملونة للخياطة' },
+  { name: 'صوف', eyebrow: 'ألوان تصنع الحكاية', image: '/assets/yarn.jpg', alt: 'كرات صوف ملونة في متجر تهاني' },
+  { name: 'خرز', eyebrow: 'تفاصيل تلمع', image: '/assets/beads.jpg', alt: 'خرز ملون مرتب في عبوات داخل متجر تهاني' },
 ];
 
 export const benefits = [
